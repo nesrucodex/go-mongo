@@ -1,0 +1,17 @@
+# Environment & Secrets
+.env
+*.env
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Binaries & Executables
+bin/
+main
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,44 @@
+### Global Variables
+@host = http://localhost
+@port = 8080
+@baseUrl = {{host}}:{{port}}/api
+
+### ------------------------------------------------------------------
+### User Module
+### ------------------------------------------------------------------
+
+### 1. Create a New User
+# @name createUser
+POST {{baseUrl}}/users
+Content-Type: application/json
+
+{
+  "username": "nesru2",
+  "password": "123456"
+}
+
+###
+
+### 2. Login User
+# @name loginUser
+POST {{baseUrl}}/users/login
+Content-Type: application/json
+
+{
+  "username": "nesru2",
+  "password": "123456"
+}
+
+###
+
+### 3. Get All Users (Default Pagination)
+# @name getUsersDefault
+GET {{baseUrl}}/users
+Content-Type: application/json
+
+###
+
+### 4. Get Users with Search, Filter & Pagination
+# @name getUsersFiltered
+GET {{baseUrl}}/users?page=1&limit=10&search=john&sort=username&order=asc
+Content-Type: application/json

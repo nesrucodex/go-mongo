@@ -1,0 +1,13 @@
+### Global Variables
+@host = http://localhost
+@port = 8080
+@baseUrl = {{host}}:{{port}}/api
+
+### ------------------------------------------------------------------
+### General Module
+### ------------------------------------------------------------------
+
+### 1. Health Check
+# @name healthCheck
+GET {{baseUrl}}/health
+Content-Type: application/json
